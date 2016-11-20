@@ -29,7 +29,7 @@ Thanks to [Ross Burton](http://burtonini.com/) and [Daniel Holbach](http://danie
 # Dependencies
 |Package      | Version | Site                   |
 |-------------|:--------|:-----------------------|
-|libsigc++ 2  |2.0.0    |libsigc.sourceforge.net |
+|libsigc++ 2  |2.0.0    |[libsigc.sourceforge.net](http://libsigc.sourceforge.net/) |
 |gtkmm 2      |2.6.0    |www.gtkmm.org           |
 |libglademm   |2.4.0    |www.gtkmm.org           |
 |gconfmm      |2.6.1    |www.gtkmm.org           |
