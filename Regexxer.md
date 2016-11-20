@@ -26,10 +26,11 @@ Thanks to [Ross Burton](http://burtonini.com/) and [Daniel Holbach](http://danie
 
 # Dependencies
 Package	Version	Site
-libsigc++ 2	2.0.0	libsigc.sourceforge.net
-gtkmm 2	2.6.0	www.gtkmm.org
-libglademm	2.4.0	www.gtkmm.org
-gconfmm	2.6.1	www.gtkmm.org
-PCRE	5.0	www.pcre.org
+libsigc++ 2	2.0.0	libsigc.sourceforge.net  
+gtkmm 2	2.6.0	www.gtkmm.org  
+libglademm	2.4.0	www.gtkmm.org  
+gconfmm	2.6.1	www.gtkmm.org  
+PCRE	5.0	www.pcre.org  
+
 All version numbers are minimum requirements, the more recent the better. I recommend to use the packages that come with your distribution if available. Note that if you install binary packages, you’ll also need the corresponding development package (usually packagename-dev) of each library.
 
