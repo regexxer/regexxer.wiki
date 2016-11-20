@@ -4,7 +4,7 @@ The screen shot should give you an idea what this is about. If your very first t
 
 Help
 
-Detailed information on the usage and syntax of Perl regular expressions is available from the Perl documentation. There is a quick start page, a tutorial and the definite manual.
+Detailed information on the usage and syntax of Perl regular expressions is available from the Perl documentation. There is a [quick start page](http://perldoc.perl.org/perlrequick.html), a [tutorial](http://perldoc.perl.org/perlretut.html) and the definite [manual](http://perldoc.perl.org/perlre.html).
 
 What’s new?
 
@@ -20,11 +20,11 @@ Lots of new translations: bg ca dz es eu fi fr hu ne pa pl sl sr sr@Latn uk vi z
 Other minor cleanups and fixes
 regexxer in Debian and Ubuntu
 
-Thanks to Ross Burton and Daniel Holbach, Debian or Ubuntu users just have to type apt-get install regexxer to immediately enjoy the wonders of regexxer.
+Thanks to [Ross Burton](http://burtonini.com/) and [Daniel Holbach](http://daniel.holba.ch/), Debian or Ubuntu users just have to type apt-get install regexxer to immediately enjoy the wonders of regexxer.
 
 RPM packages
 
-Christoph Wickert maintains RPM packages of regexxer in the Fedora Extras repository.
+[Christoph Wickert](http://www.christoph-wickert.de/) maintains RPM packages of regexxer in the [Fedora Extras](http://fedoraproject.org/wiki/Extras/) repository.
 
 Dependencies
 
