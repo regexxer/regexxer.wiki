@@ -9,16 +9,16 @@ Detailed information on the usage and syntax of Perl regular expressions is avai
 
 After more than two years of waiting, regexxer 0.9 is finally there! Here’s a quick summary of the changes in this release:
 
-Command line option support
-Icon theme support
-Now builds a working executable on systems with newer libglade
-New GTK+ file chooser button
-Replaced about dialog with stock GTK+ one
-Completely revamped build system
-Lots of new translations: bg ca dz es eu fi fr hu ne pa pl sl sr sr@Latn uk vi zh_CN zh_HK zh_TW
-Other minor cleanups and fixes
-regexxer in Debian and Ubuntu
+* Command line option support
+* Icon theme support
+* Now builds a working executable on systems with newer libglade
+* New GTK+ file chooser button
+* Replaced about dialog with stock GTK+ one
+* Completely revamped build system
+* Lots of new translations: bg ca dz es eu fi fr hu ne pa pl sl sr sr@Latn uk vi zh_CN zh_HK zh_TW
+* Other minor cleanups and fixes
 
+# regexxer in Debian and Ubuntu
 Thanks to [Ross Burton](http://burtonini.com/) and [Daniel Holbach](http://daniel.holba.ch/), Debian or Ubuntu users just have to type apt-get install regexxer to immediately enjoy the wonders of regexxer.
 
 # RPM packages
