@@ -1,6 +1,6 @@
 regexxer is a nifty GUI search/replace tool featuring Perl-style regular expressions. If you need project-wide substitution and you’re tired of hacking sed command lines together, then you should definitely give it a try.
 
-The screen shot should give you an idea what this is about. If your very first thought was “Hey, I must have this!”, then go for it and download the latest tarball.
+The ![screen shot](regexxer-screenshot.png) should give you an idea what this is about. If your very first thought was “Hey, I must have this!”, then go for it and download the latest tarball.
 
 # Help
 Detailed information on the usage and syntax of Perl regular expressions is available from the Perl documentation. There is a [quick start page](http://perldoc.perl.org/perlrequick.html), a [tutorial](http://perldoc.perl.org/perlretut.html) and the definite [manual](http://perldoc.perl.org/perlre.html).
