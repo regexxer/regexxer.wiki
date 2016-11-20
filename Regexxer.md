@@ -25,7 +25,7 @@ Thanks to [Ross Burton](http://burtonini.com/) and [Daniel Holbach](http://danie
 [Christoph Wickert](http://www.christoph-wickert.de/) maintains RPM packages of regexxer in the [Fedora Extras](http://fedoraproject.org/wiki/Extras/) repository.
 
 # Dependencies
-Package	Version	Site
+Package	Version	Site  
 libsigc++ 2	2.0.0	libsigc.sourceforge.net  
 gtkmm 2	2.6.0	www.gtkmm.org  
 libglademm	2.4.0	www.gtkmm.org  
