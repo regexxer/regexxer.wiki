@@ -2,11 +2,10 @@ regexxer is a nifty GUI search/replace tool featuring Perl-style regular express
 
 The screen shot should give you an idea what this is about. If your very first thought was “Hey, I must have this!”, then go for it and download the latest tarball.
 
-Help
-
+# Help
 Detailed information on the usage and syntax of Perl regular expressions is available from the Perl documentation. There is a [quick start page](http://perldoc.perl.org/perlrequick.html), a [tutorial](http://perldoc.perl.org/perlretut.html) and the definite [manual](http://perldoc.perl.org/perlre.html).
 
-What’s new?
+# What’s new?
 
 After more than two years of waiting, regexxer 0.9 is finally there! Here’s a quick summary of the changes in this release:
 
@@ -22,12 +21,10 @@ regexxer in Debian and Ubuntu
 
 Thanks to [Ross Burton](http://burtonini.com/) and [Daniel Holbach](http://daniel.holba.ch/), Debian or Ubuntu users just have to type apt-get install regexxer to immediately enjoy the wonders of regexxer.
 
-RPM packages
-
+# RPM packages
 [Christoph Wickert](http://www.christoph-wickert.de/) maintains RPM packages of regexxer in the [Fedora Extras](http://fedoraproject.org/wiki/Extras/) repository.
 
-Dependencies
-
+# Dependencies
 Package	Version	Site
 libsigc++ 2	2.0.0	libsigc.sourceforge.net
 gtkmm 2	2.6.0	www.gtkmm.org
