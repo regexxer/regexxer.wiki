@@ -1,6 +1,6 @@
 regexxer is a nifty GUI search/replace tool featuring Perl-style regular expressions. If you need project-wide substitution and you’re tired of hacking sed command lines together, then you should definitely give it a try.
 
-![screen shot](regexxer-screenshot.png) 
+[screen shot](regexxer-screenshot.png) 
 
 The screenshot should give you an idea what this is about. If your very first thought was “Hey, I must have this!”, then go for it and download the [latest tarball](https://github.com/regexxer/regexxer/wiki/Releases).
 
